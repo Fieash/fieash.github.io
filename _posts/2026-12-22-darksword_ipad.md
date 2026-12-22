@@ -107,11 +107,12 @@ While being stuck previously, I thought that I would not be able to get root sin
 TODO
 
 ## References
- [DarkSword iOS exploit chain writeup by google](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain) 
- [htimesnine/DarkSword-RCE](https://github.com/htimesnine/DarkSword-RCE) public sample
- [blacktop/symbolicator](https://github.com/blacktop/symbolicator) symbolicating the kernelcache
- [blacktop/ipsw](https://github.com/blacktop/ipsw) ofc
- [opa334/XPF](https://github.com/opa334/XPF) runtime kernel offset finder, using `xpf_test` to print a dictionary for our kernelcache, verifying kernel base/pointer_mask/T1SZ_BOOT
- [wh1te4ever/darksword-kexploit-fun](https://github.com/wh1te4ever/darksword-kexploit-fun) The app we built off of.
- [rooootdev/lara](https://github.com/rooootdev/lara) M series iPad handling reference for the exploit
- [toybox](https://github.com/landley/toybox) busybox for iOS
+
+- [DarkSword iOS exploit chain writeup by google](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain)
+- [htimesnine/DarkSword-RCE](https://github.com/htimesnine/DarkSword-RCE) public sample
+- [blacktop/symbolicator](https://github.com/blacktop/symbolicator) symbolicating the kernelcache
+- [blacktop/ipsw](https://github.com/blacktop/ipsw) ofc
+- [opa334/XPF](https://github.com/opa334/XPF) runtime kernel offset finder, using `xpf_test` to print a dictionary for our kernelcache, verifying kernel base/pointer_mask/T1SZ_BOOT
+- [wh1te4ever/darksword-kexploit-fun](https://github.com/wh1te4ever/darksword-kexploit-fun) The app we built off of.
+- [rooootdev/lara](https://github.com/rooootdev/lara) M series iPad handling reference for the exploit
+- [toybox](https://github.com/landley/toybox) busybox for iOS
