@@ -5,8 +5,9 @@ categories: Infosec
 pin: false
 published: true
 ---
-# Root shell on iPadOS 18.6.2 with Darksword
+
 ![ipad]({{ '/assets/images/darkswordipad/shell.png' | relative_url }})
+> Root shell on iPadOS 18.6.2 with Darksword
 
 ## Purpose
 I was really interested in the Darksword exploit chain, having read about it here and there, and while procastinating during my exams, I revisited it!
