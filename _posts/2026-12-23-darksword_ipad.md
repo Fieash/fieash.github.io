@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "YesWeHack Dojo 52"
+title:  "Root on iPadOS 18.6.2"
 categories: Infosec
 pin: false
 published: true
